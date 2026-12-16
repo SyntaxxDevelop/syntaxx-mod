@@ -1,0 +1,41 @@
+type: flying
+localizedName: Skies
+description: An agile remnant aerial unit built for Starivitix's high winds—capable of rapid scouting, mining, construction, and starlight suppression.
+flying: true
+lowAltitude: true
+speed: 5.0
+accel: 0.09
+drag: 0.04
+hitSize: 12
+health: 350
+armor: 5
+buildSpeed: 1.0
+mineSpeed: 5.0
+mineTier: 2
+itemCapacity: 40
+engineOffset: 6
+engineSize: 2.5
+research: core-remnant
+
+weapons: [
+  {
+    name: "skies-hologram"
+    top: false
+    mirror: false
+    x: 20
+    y: 0
+    reload: 8
+    shootSound: shootGattling
+    shootSoundVolume: 0.4
+    bullet: {
+      type: LaserBoltType
+      speed: 7.5
+      lifetime: 35
+      damage: 5
+      width: 2.0
+      length: 13
+      frontColor: fef08a
+      backColor: 7dd3fc
+    }
+  }
+]
