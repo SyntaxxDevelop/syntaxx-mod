@@ -1,0 +1,7 @@
+type: Item
+localizedName: Aluminum
+description: A lightweight, corrosion-resistant silver metal used in basic framing, turbines, and hulls.
+color: cbd5e1
+hardness: 1
+cost: 1.0
+research: core-remnant
