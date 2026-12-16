@@ -1,0 +1,6 @@
+type: Prop
+name: Starlight crystal
+variants: 0
+breakable: true
+alwaysReplace: true
+mapColor: e0f2fe

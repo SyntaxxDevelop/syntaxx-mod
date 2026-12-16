@@ -1,0 +1,5 @@
+type: Floor
+name: Starivitix Dust
+variants: 0
+mapColor: 38bdf8
+walkSound: dullExplosion

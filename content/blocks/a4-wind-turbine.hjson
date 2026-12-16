@@ -1,0 +1,32 @@
+type: SolarGenerator
+name: Wind Turbine
+description: Basic wind generator.
+size: 3
+health: 360
+powerProduction: 0.25
+requirements: [
+  uranium/25
+  azurite/35
+]
+category: power
+research: core-remnant
+researchCost: [
+  uranium/35
+  aluminum/45
+  azurite/20
+]
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -blade
+      spinSprite: true
+      rotateSpeed: 10.0
+    }
+  ]
+}

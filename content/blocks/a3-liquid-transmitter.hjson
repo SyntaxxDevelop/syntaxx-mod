@@ -1,0 +1,29 @@
+name: "liquid-transmitter"
+type: MassDriver
+description: Launches compressed liquid packets across the distances to distant conduits or containers.
+health: 350
+size: 2
+reloadTime: 60
+range: 80
+rotateSpeed: 5
+itemCapacity: 0
+liquidCapacity: 20
+hasLiquids: true
+outputsLiquid: true
+shootSound: shootSuperLaser
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.5
+  }
+}
+requirements: [
+  aluminum/15
+  azurite/5
+]
+category: liquid
+research: core-remnant
+researchCost: [
+  aluminum/35
+  azurite/45
+]

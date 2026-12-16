@@ -1,0 +1,5 @@
+type: OreBlock
+itemDrop: azurite
+oreDefault: true
+oreThreshold: 0.84
+oreScale: 24.8

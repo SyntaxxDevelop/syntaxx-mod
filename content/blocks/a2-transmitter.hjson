@@ -1,0 +1,22 @@
+{
+name: Transmitter
+type: MassDriver
+description: A. transmitter that launches items across long distances.
+health: 350
+size: 2
+reloadTime: 60
+range: 80
+rotateSpeed: 0.7
+itemCapacity: 20
+shootSound: shootSuperLaser
+requirements: [
+  aluminum/15
+  azurite/5
+]
+category: distribution
+research: core-remnant
+researchCost: [
+  aluminum/35
+  azurite/45
+]
+}

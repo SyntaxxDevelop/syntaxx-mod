@@ -1,0 +1,6 @@
+type: OreBlock
+itemDrop: uranium
+oreDefault: true
+oreThreshold: 0.87
+oreScale: 26.2
+variant: 1
