@@ -1,0 +1,6 @@
+type: Item
+localizedName: Voidstone
+description: A dark, purple-veined lunar mineral compressed beneath Starivitix's crust. Extremely dense and resilient.
+color: 6b21a8
+hardness: 4
+cost: 1.8
