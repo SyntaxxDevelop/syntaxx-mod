@@ -1,0 +1,14 @@
+type: CoreBlock
+name: Core Remnant
+description: Command core for Syntaxx operations on Starivitix. Deploys the Skies core unit.
+size: 2
+health: 4000
+itemCapacity: 3000
+category: effect
+unitType: skies
+unitCapModifier: 8
+alwaysUnlocked: true
+requirements: [
+  aluminum/800
+  azurite/600
+]
