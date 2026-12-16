@@ -1,0 +1,11 @@
+name: Acid
+description: Corrosive dark-and-lime green acid bubbling through Starivitix's crater basins.
+color: 4ade80
+barColor: 86efac
+lightColor: 22c55e66
+viscosity: 0.5
+temperature: 0.7
+heatCapacity: 0.5
+flammability: 0
+explosiveness: 0
+effect: melting
