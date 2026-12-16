@@ -1,0 +1,29 @@
+{
+  name: "syntaxx"
+  displayName: "[[]#FF0000]Syntaxx[[]]"
+  author: "[[]#FF0000]Syntaxx Develop[[]]"
+  description: '''
+  [[]#FF0000][TRANSMISSION INTERCEPTED // ORIGIN: THE SYNTAXX][[]]
+
+  You were never meant to ask questions—only to execute the directive. Deployed across deep space with minimal schematics and an unstable core signal, you have been dropped into a contested system where three worlds dictate the future of the sector:
+
+  • [[]#A020F0]Serpulo[[]] — scarred, resource-choked, and crawling with remnants of old wars.
+  • [[]#FFA500]Erekir[[]] — volatile, scorched, and unforgiving to anything built without precision.
+  • [[]#93E2EE]Starivitix[[]] — a cold, quiet frontier hiding signals The Syntaxx refuses to explain.
+
+  Command's orders are absolute: bypass the other fronts and establish a foothold on "[[]#93E2EE]Starivitix[[]]". Yet the deeper your sensors scan, the less their mission parameters add up. Will you follow their directive blindly—or uncover what they buried out here?
+
+  [[]#FF0000]⚠️ USED MINIMAL ASSETS FROM EXOPROSOPA ⚠️[[]]
+
+  Current Build Status: [[]#FF0000]5%[[]] complete. Many systems, sectors, and textures are early placeholders and remain subject to change as the transmission stabilizes.
+
+  Thank you for playing and testing our mod—your support keeps this project alive.
+
+  Credit to: [[]#93E2EE]Thmspiroct[[]]
+'''
+
+  version: "0.04-Alpha"
+subtitle: "[#93e2ee[]]0.04-Alpha: Mod indev."
+  minGameVersion: "146"
+  Java: true
+}
