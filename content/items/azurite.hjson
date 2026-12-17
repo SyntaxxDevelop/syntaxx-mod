@@ -1,0 +1,7 @@
+type: Item
+localizedName: Azurite
+description: A deep cobalt-blue copper carbonate mineral prized for high-efficiency wireless transmission components.
+color: 2563eb
+hardness: 2
+cost: 1.2
+research: core-remnant

@@ -1,0 +1,7 @@
+type: Item
+localizedName: Starlight
+description: A rare blue-and-gold crystal infused with Starivitix's ambient stellar radiation.
+color: 7dd3fc
+hardness: 4
+cost: 2.0
+charge: 0.6

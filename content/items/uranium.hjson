@@ -1,0 +1,8 @@
+type: Item
+localizedName: Uranium
+description: A dense, radioactive mineral capable of sustaining high-yield fission reactors and kinetic munitions.
+color: a3e635
+hardness: 3
+cost: 1.5
+radioactivity: 0.9
+research: core-remnant
